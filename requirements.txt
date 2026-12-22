@@ -1,0 +1,4 @@
+pymatgen>=2024.0
+scikit-image>=0.22
+matplotlib>=3.8
+numpy>=1.26
